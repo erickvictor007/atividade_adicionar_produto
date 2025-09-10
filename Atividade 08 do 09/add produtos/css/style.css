@@ -1,0 +1,80 @@
+html {
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center; 
+    background-attachment: fixed; 
+    
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+body{
+   background:linear-gradient(rgb(17, 13, 13), rgb(75, 31, 31), rgb(180, 34, 24) ) ;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+       background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center; 
+    background-attachment: fixed; 
+    
+}
+.additem{
+    text-align: center;
+    align-items: justify;
+    padding: 20px;
+    
+}
+.additem h1, p, label,  ul, li{
+    color: aliceblue;
+}
+.additem input{
+    border-radius: 20px;
+    margin-bottom: 20px;
+    border: 102px;
+    font-size: 40px;    
+    border-color: beige;
+}
+.additem button{
+    border: 40px;
+    border-radius: 60px;
+    max-width: 400px;
+    font-size: 20px;
+    border-color: beige;
+   text-align: justify;
+   margin: 40px, 20px,40px, 20px;
+   padding: 20px;
+   text-decoration: none;
+   
+}
+.additem li{
+    font-size: 30px;
+    margin-bottom: 10px;
+    border: 40px;
+
+}
+.additem button :hover{
+      color: red;
+  text-decoration: underline;
+  
+}
+img{
+    align-items: center;
+   border: 40px;
+   width: 300px;
+   margin: 50px;
+
+
+}
+div .camisa{
+    align-items: center;
+}
+.novoItem{
+    margin-top: 20px;
+}

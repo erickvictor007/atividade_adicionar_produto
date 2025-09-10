@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Compras</title>
+</head>
+<body>
+  <div class="user" style="text-align: center; align-items: center;">
+    <h1>Preencher as informações básicas</h1>
+    <form>
+      <label for="nomeUser">Digite seu Nome</label><br>
+      <input type="text" name="nome" id="nomeUser"><br><br>
+
+      <label for="idade">Digite sua idade</label><br>
+      <input type="number" name="idade" id="idade"><br><br>
+
+      <label for="cpf">Digite seu CPF</label><br>
+      <input type="text" name="cpf" id="cpf"><br><br>
+
+      <label for="estadoCivil">Digite seu Estado Civil</label><br>
+      <input type="text" name="estadoCivil" id="estadoCivil"><br><br>
+       
+    </form>
+  </div>
+
+  <div class="produtos" style="align-items: center; margin: 8%; text-align: center;">
+    <h1>Produtos</h1>
+    <tr>
+      <td>
+        <img src="/Atividade 05 do 09/img/camisa1.png" alt="img1" style="max-width: 180px;"><br>
+        <label for="produto1">Produto 1</label><br>
+        <button type="button" onclick="adicionarItem('Produto 1')">Adicionar</button><br>
+      </td>
+      <td>
+        <img src="/Atividade 05 do 09/img/camisa2.png" alt="img2" style="max-width: 180px;"><br>
+        <label for="produto2">Produto 2</label><br>
+        <button type="button" onclick="adicionarItem('Produto 2')">Adicionar</button><br>
+      </td>
+      <td>
+        <img src="/Atividade 05 do 09/img/camisa3.png" alt="img3" style="max-width: 180px;"><br>
+        <label for="produto3">Produto 3</label><br>
+        <button type="button" onclick="adicionarItem('Produto 3')">Adicionar</button><br>
+      </td>
+    </tr>
+  </div>
+
+  <div style="text-align: center; margin-top: 30px;">
+    <h2>Lista de Compras</h2>
+    <ul id="listaCompras"></ul>
+    <button type="button" onclick="limparLista()">Limpar Lista</button>
+    <button type="buttom" onclick="compraProduto()">Finalizar Compras</button>
+  </div>
+
+  <script src="/Atividade 05 do 09/js/script.js"></script>
+</body>
+</html>
